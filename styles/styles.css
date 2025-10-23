@@ -5,8 +5,9 @@
   text-align: center;
   width: 100%;
   position: sticky;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra opcional */
-  z-index: 1000;       /* Garante que fique acima dos outros elementos */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+  z-index: 1000;  
+  top: 0;     
 }
 .navitem {
   margin: 10px;
